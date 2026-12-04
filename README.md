@@ -1,5 +1,8 @@
 # Oroboro Wildfire 3D — Ember Ecology
 
+**Live app:** <https://caitlynrandels-del.github.io/Orroboro-Wildfire-Sim-3D-Spatial-/>
+
+
 A real-time 3D visualization of wildfire spread, modeled as a predator/prey
 ecology rather than literal fire physics.
 
