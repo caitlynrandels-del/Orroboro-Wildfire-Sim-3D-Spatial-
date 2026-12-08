@@ -66,8 +66,3 @@ but this is a **separate, standalone demo** — it does not connect to
 - Minified/compiled output — not hand-editable the way the other plain
   HTML/JS files in this project are; changes would need to come from
   re-exporting the original React source, if available.
-
-## Copyright / License
-Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
-
-Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
